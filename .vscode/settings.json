@@ -1,5 +1,6 @@
 {
   // Chỉ áp dụng cho file TypeScript, không đụng tới file .md
+  "files.autoSave": "onFocusChange",
   "[typescript]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode",
     "editor.formatOnSave": true

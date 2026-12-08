@@ -1,0 +1,12 @@
+# Thư viện tải về, cài lại được bằng npm install
+node_modules/
+
+# Bản build, tạo lại được bằng npm run build
+dist/
+
+# File chứa thông tin bí mật
+.env
+*.local
+
+# File log
+*.log
