@@ -1,0 +1,7 @@
+{
+  // Chỉ áp dụng cho file TypeScript, không đụng tới file .md
+  "[typescript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.formatOnSave": true
+  }
+}
